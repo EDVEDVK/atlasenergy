@@ -1,0 +1,67 @@
+:root {
+  --bg: #020611;
+  --bg-panel: rgba(6, 14, 26, 0.72);
+  --border: rgba(53, 224, 216, 0.22);
+  --border-glow: rgba(53, 224, 216, 0.10);
+  --cyan: #35e0d8;
+  --cyan-dim: #6b8198;
+  --cyan-bright: #8ffaf4;
+  --text: #cfe9ff;
+  --text-bright: #e8f5ff;
+  --text-muted: #5a7088;
+  --accent-green: #4ce08a;
+  --accent-amber: #ffb454;
+  --accent-red: #ff5c6c;
+  --accent-red-dim: #ff8a95;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Consolas, monospace;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.25);
+  --shadow-glow: 0 0 20px rgba(53,224,216,0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--bg);
+  font: 13px/1.5 var(--font-sans);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
